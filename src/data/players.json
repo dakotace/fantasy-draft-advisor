@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mh1",
+    "name": "Mahomes, Patrick",
+    "rank": 1,
+    "position": "QB",
+    "nflTeam": "KC",
+    "advp": 1.2
+  },
+  {
+    "id": "jt1",
+    "name": "Taylor, Jonathan",
+    "rank": 2,
+    "position": "RB",
+    "nflTeam": "IND",
+    "advp": 1.5
+  },
+  {
+    "id": "cmc1",
+    "name": "McCaffrey, Christian",
+    "rank": 3,
+    "position": "RB",
+    "nflTeam": "SF",
+    "advp": 2.1
+  },
+  {
+    "id": "lj1",
+    "name": "Jefferson, Justin",
+    "rank": 4,
+    "position": "WR",
+    "nflTeam": "MIN",
+    "advp": 2.8
+  },
+  {
+    "id": "aek1",
+    "name": "Kelce, Travis",
+    "rank": 5,
+    "position": "TE",
+    "nflTeam": "KC",
+    "advp": 3.2
+  },
+  {
+    "id": "aj1",
+    "name": "Jones, Aaron",
+    "rank": 6,
+    "position": "RB",
+    "nflTeam": "GB",
+    "advp": 3.9
+  },
+  {
+    "id": "kw1",
+    "name": "Walker, Kenneth",
+    "rank": 7,
+    "position": "RB",
+    "nflTeam": "SEA",
+    "advp": 4.1
+  },
+  {
+    "id": "sh1",
+    "name": "Hill, Stefon",
+    "rank": 8,
+    "position": "WR",
+    "nflTeam": "MIA",
+    "advp": 4.5
+  },
+  {
+    "id": "cw1",
+    "name": "Waddle, DeVante",
+    "rank": 9,
+    "position": "WR",
+    "nflTeam": "MIA",
+    "advp": 5.2
+  },
+  {
+    "id": "ed1",
+    "name": "Diggs, Stefon",
+    "rank": 10,
+    "position": "WR",
+    "nflTeam": "BUF",
+    "advp": 5.8
+  }
+]
